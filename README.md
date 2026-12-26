@@ -1,4 +1,5 @@
 # BeatSync Lab
+<img width="345" height="741" alt="image" src="https://github.com/user-attachments/assets/315c875e-2146-405a-85c9-5444b9853e29" />
 
 **BeatSync Lab** is an Android test harness built with **Kotlin + Jetpack Compose** hosting a full-screen, hardware-accelerated **WebGL2 (`GLSL 300 es`)** and **Web Audio API** rhythm latency tester inside Android `WebView`.
 
