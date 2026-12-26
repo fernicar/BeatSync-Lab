@@ -1,0 +1,6 @@
+{
+  "name": "BeatSync Lab",
+  "description": "WebGL2 drum-sync rhythm and input latency tester running inside Android WebView.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

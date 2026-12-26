@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BeatSync Lab</string>
+    <string name="fallback_title">WebGL2 Unavailable</string>
+    <string name="fallback_subtitle">Your device or WebView version could not start a WebGL2 context.</string>
+    <string name="fallback_hint">Try updating Android System WebView (or Chrome) from the Play Store, then reopen the app.</string>
+    <string name="fallback_retry">Retry</string>
+    <string name="fallback_copy_diagnostics">Copy Diagnostics</string>
+    <string name="fallback_webview_label">WebView Version</string>
+    <string name="fallback_android_label">Android OS</string>
+    <string name="fallback_audio_label">Native Audio</string>
+    <string name="fallback_error_label">Reason</string>
+</resources>
